@@ -80,7 +80,7 @@ function App() {
             Order Management
           </h1>
           <p className="text-lg text-gray-500">
-            Real-time database updates via Application-Level Event Bus (SSE).
+            Real-time database updates.
           </p>
           <div className="mt-4 flex items-center justify-center space-x-2">
             <span className={`relative flex h-3 w-3`}>
